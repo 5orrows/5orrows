@@ -10,7 +10,7 @@
 <h6 align="center">
  
 <p align="center">  
-⠀><a href="https://rentry.org/sharkittyarts"><img src="https://files.catbox.moe/81i2p0.png" width="150” height="auto"
+⠀><a href="https://rentry.co/sharkittyarts"><img src="https://files.catbox.moe/81i2p0.png" width="150” height="auto"
  
 <p align="center">  
  ><a href="https://rentry.co/sharkittens"><img src="https://files.catbox.moe/of26sa.png" width="140” height="auto"
