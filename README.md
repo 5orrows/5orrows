@@ -60,6 +60,12 @@
 
 <h6 align="center">
 
+
+<a href="https://sorrowism.straw.page"><img src="https://files.catbox.moe/6rd9up.png" width="200"></a><br>
+<a href="https://pbalim.atabook.org"><img src="https://files.catbox.moe/81tupq.png" width="200"></a><br>
+<a href="https://lovingsouls.straw.page"><img src="https://files.catbox.moe/zirgfw.png" width="200"></a><br>
+<a href="https://en.pronouns.page/@5orrows"><img src="https://files.catbox.moe/amc0o5.png" width="200"></a>
+
 <!--
 **5orrows/5orrows** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
